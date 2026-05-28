@@ -1,0 +1,13 @@
+checklist_item,required_note,completed,notes
+Client/property,Name address phone email roof type storm date purpose,no,
+FAA/airspace,Part 107 registration Remote ID airspace check local restrictions,no,
+Weather,Wind gusts precipitation visibility sun angle recent storm hazards,no,
+Site safety,People pets vehicles trees service drops power lines pools fences neighbors,no,
+Aircraft,Batteries props controller storage camera settings RTH altitude obstacle sensing,no,
+Measurement data,Roof report pitch squares facets eaves rakes ridges hips valleys,no,
+Wide shots,Four elevations four corners complete roof overview,no,
+Component shots,Ridges hips valleys eaves rakes vents pipe boots chimney skylights gutters,no,
+Hail shots,Candidate impacts granule loss soft metals collateral damage slope pattern,no,
+Wind shots,Lifted tabs creases missing shingles ridge caps edge damage debris impact,no,
+Field verification,Drone-visible suspected requires tactile confirmation confirmed,no,
+Report package,Photo log roof diagram measurement summary storm record limitations next step,no,

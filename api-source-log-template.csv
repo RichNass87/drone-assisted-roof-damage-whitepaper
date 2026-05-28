@@ -1,0 +1,4 @@
+source_layer,source_name,endpoint_or_dataset,address_or_coordinates,date_time_pulled,output_summary,field_verified,limitations,reviewer
+Property geocode,Geocoding API,,123 Main St,2026-05-28T10:00:00Z,Lat/long resolved,no,Confirm correct structure,
+Map imagery,Google Maps satellite,,123 Main St,2026-05-28T10:05:00Z,Satellite context,no,Imagery date may vary,
+Storm data,NOAA/NCEI Storm Events,,County/coordinates,2026-05-28T10:10:00Z,Hail/wind context,no,Does not prove property-specific damage,

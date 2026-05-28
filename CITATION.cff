@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this white paper, please cite it using the metadata below."
+type: report
+title: "Drone-Assisted Asphalt Shingle Storm-Damage Documentation"
+authors:
+  - family-names: "Nasser"
+    given-names: "Richard"
+    affiliation: "Inspector Roofing and Restoration"
+abstract: "A practical white paper on drone-assisted asphalt shingle storm-damage documentation using DJI Air 3S imagery, around-house flight workflow, Google Solar/Maps API measurement intelligence, LiDAR/satellite measurement support, AI-assisted reporting, and safety-first inspection practice."
+keywords:
+  - drone roof inspection
+  - DJI Air 3S
+  - asphalt shingles
+  - hail damage
+  - wind damage
+  - Google Solar API
+  - Google Maps Platform
+  - LiDAR measurement
+  - AI-assisted inspection
+  - roof safety
+  - storm damage documentation
+year: 2026
+date-released: 2026-05-28
+institution: "Inspector Roofing and Restoration"
+url: "https://github.com/YOUR-USERNAME/drone-assisted-roof-damage-whitepaper"

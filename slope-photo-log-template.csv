@@ -1,0 +1,3 @@
+photo_id,date,address,slope_id,component,observation,status,file_name,notes
+001,2026-05-28,123 Main St,S1,Field shingles,Granule displacement,requires tactile confirmation,20260528_123Main_S1_FieldShingle_GranuleLoss_001.jpg,
+002,2026-05-28,123 Main St,S2,Rake edge,Lifted tab,suspected,20260528_123Main_S2_RakeEdge_LiftedTab_002.jpg,

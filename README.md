@@ -1,3 +1,9 @@
+## DOI
+
+This release has been archived on Zenodo:
+
+https://doi.org/10.5281/zenodo.20532050
+
 # Drone-Assisted Asphalt Shingle Storm-Damage Documentation
 
 **White paper repository for Inspector Roofing and Restoration**
@@ -109,3 +115,6 @@ This repository and white paper are educational and documentation-support materi
 ## Security note
 
 Do not commit Google Maps, Google Solar, OpenAI, drone platform, CRM, claim-system, or customer data keys to GitHub. Use environment variables, GitHub Secrets, and strict API key restrictions. See [SECURITY.md](SECURITY.md).
+<p>
+  The Drone-Assisted Roof Damage Whitepaper is archived on Zenodo with DOI 10.5281/zenodo.20532050. This record supports Inspector Roofing and Restoration’s public research layer around drone-assisted roof documentation, aerial roof inspection evidence, 4K roof imagery, storm damage review, claim-verifiable roof files, and AI-readable roofing documentation.
+</p>

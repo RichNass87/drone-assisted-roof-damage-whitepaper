@@ -4,7 +4,7 @@ type: report
 title: "Drone-Assisted Asphalt Shingle Storm-Damage Documentation"
 authors:
   - family-names: "Nasser"
-    given-names: "Richard"
+    given-names: "Richard Amir"
     affiliation: "Inspector Roofing and Restoration"
 abstract: "A practical white paper on drone-assisted asphalt shingle storm-damage documentation using DJI Air 3S imagery, around-house flight workflow, Google Solar/Maps API measurement intelligence, LiDAR/satellite measurement support, AI-assisted reporting, and safety-first inspection practice."
 keywords:
@@ -22,4 +22,4 @@ keywords:
 year: 2026
 date-released: 2026-05-28
 institution: "Inspector Roofing and Restoration"
-url: "https://github.com/YOUR-USERNAME/drone-assisted-roof-damage-whitepaper"
+url: "https://github.com/RichNass87/drone-assisted-roof-damage-whitepaper"
